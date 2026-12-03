@@ -3,5 +3,5 @@
 Verilog implementations of basic combinational logic circuits.
 
 ## Files
-- design.v
-- testbench.v
+- combinational_circuits.v
+- combinational_circuits_test_bench.v
