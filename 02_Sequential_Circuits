@@ -1,0 +1,10 @@
+# Sequential Circuits
+
+Implementation and simulation of sequential digital circuits using Verilog HDL.
+
+## Files
+- sequential_circuits.v
+- sequential_circuits_test_bench.v
+
+## Tool
+ModelSim Intel FPGA Edition
